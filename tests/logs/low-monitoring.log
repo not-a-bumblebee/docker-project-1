@@ -1,0 +1,458 @@
+===== 2026-12-02 02:12:24 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 4%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          106m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   8m           119Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            156m         193Mi           
+mysql-0                              18m          427Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:12:31 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 4%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          106m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   8m           119Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            156m         193Mi           
+mysql-0                              18m          427Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:12:37 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 4%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          107m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   3m           119Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            160m         193Mi           
+mysql-0                              29m          428Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:12:44 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 4%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          107m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   3m           119Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            160m         193Mi           
+mysql-0                              29m          428Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:12:51 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 4%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          107m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   3m           119Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            160m         193Mi           
+mysql-0                              29m          428Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:12:58 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 4%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          107m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   3m           119Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            160m         193Mi           
+mysql-0                              29m          428Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:13:05 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 4%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          107m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   3m           119Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            160m         193Mi           
+mysql-0                              29m          428Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:13:12 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 8%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          107m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   87m          119Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            105m         333Mi           
+mysql-0                              46m          428Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:13:19 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 8%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          107m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   87m          119Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            105m         333Mi           
+mysql-0                              46m          428Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:13:26 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 8%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          107m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   87m          119Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            105m         333Mi           
+mysql-0                              46m          428Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:13:33 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 8%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          107m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   87m          119Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            105m         333Mi           
+mysql-0                              46m          428Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:13:40 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 8%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          108m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   135m         120Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            218m         192Mi           
+mysql-0                              48m          428Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:13:47 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 8%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          108m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   135m         120Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            218m         192Mi           
+mysql-0                              48m          428Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:13:53 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 8%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          108m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   135m         120Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            218m         192Mi           
+mysql-0                              48m          428Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:14:00 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 8%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          108m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   135m         120Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            218m         192Mi           
+mysql-0                              48m          428Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:14:08 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 8%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          108m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   109m         119Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            129m         192Mi           
+mysql-0                              47m          428Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:14:15 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 8%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          108m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   109m         119Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            129m         192Mi           
+mysql-0                              47m          428Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:14:22 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 39%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          108m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   109m         119Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            129m         192Mi           
+mysql-0                              47m          428Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:14:29 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 39%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          108m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   109m         119Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            129m         192Mi           
+mysql-0                              47m          428Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:14:36 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 39%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          109m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   122m         120Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            194m         193Mi           
+mysql-0                              45m          428Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:14:43 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 39%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          109m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   122m         120Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            194m         193Mi           
+mysql-0                              45m          428Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:14:50 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 39%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          109m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   122m         120Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            194m         193Mi           
+mysql-0                              45m          428Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:14:57 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 39%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          109m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   122m         120Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            194m         193Mi           
+mysql-0                              45m          428Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:15:04 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 39%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          109m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   122m         120Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            194m         193Mi           
+mysql-0                              45m          428Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:15:11 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 39%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          109m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   149m         121Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            165m         192Mi           
+mysql-0                              61m          428Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:15:18 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 39%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          109m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   149m         121Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            165m         192Mi           
+mysql-0                              61m          428Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:15:25 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 64%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          109m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   149m         121Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            165m         192Mi           
+mysql-0                              61m          428Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:15:32 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 64%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          109m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   149m         121Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            165m         192Mi           
+mysql-0                              61m          428Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:15:40 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 67%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          110m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   165m         119Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            182m         193Mi           
+mysql-0                              55m          427Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:15:47 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 67%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-tw567   1/1     Running   0          110m
+===== CPU AND MEMORY =====
+NAME                                 CPU(cores)   MEMORY(bytes)   
+analytics-service-679d8c8956-tw567   165m         119Mi           
+auth-service-6f86f4c7c6-p5vmd        1m           23Mi            
+mongodb-0                            182m         193Mi           
+mysql-0                              55m          427Mi           
+web-app-6d98bb8655-nd7qm             1m           44Mi            
+
+===== 2026-12-02 02:15:54 =====
+===== HPA =====
+NAME            REFERENCE                      TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+analytics-hpa   Deployment/analytics-service   cpu: 67%/60%   1         5         1          2d1h
+===== ANALYTICS PODS =====
+NAME                                 READY   STATUS    RESTARTS   AGE
+analytics-service-679d8c8956-fg757   0/1     Running   0          5s
+analytics-service-679d8c8956-tw567   1/1     Running   0          110m

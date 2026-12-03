@@ -1,7 +1,5 @@
 #!/bin/bash
 
-# Expose the service port before running
-
 # Usage: ./run-test.sh <test_file.js> <log_name>
 
 TEST_FILE="$1"

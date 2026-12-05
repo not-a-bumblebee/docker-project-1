@@ -2,8 +2,21 @@ from flask import Flask, jsonify
 import mysql.connector
 from pymongo import MongoClient
 import os
+import logging
+
+import signal
+import sys
+
+logging.basicConfig(level=logging.INFO)
+logger = logging.getLogger(__name__)
 
 app = Flask(__name__)
+
+def handle_sigterm(signum, frame):
+    logger.info("Received SIGTERM. Shutting down gracefully.")
+    sys.exit(0)
+
+signal.signal(signal.SIGTERM, handle_sigterm)
 
 def get_mysql_db():
     return mysql.connector.connect(
@@ -51,6 +64,7 @@ def trigger_analytics():
         return jsonify({"success": True, "message": "Analytics synced to MongoDB successfully."}), 200
 
     except Exception as e:
+        logging.exception("Analytics service encountered an error")
         return jsonify({"success": False, "error": str(e)}), 500
 
 if __name__ == '__main__':

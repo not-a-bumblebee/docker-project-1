@@ -1,3 +1,5 @@
 .env
 **/node_modules/
 **/__pycache__/
+app-secrets.yaml
+instructions.MD
